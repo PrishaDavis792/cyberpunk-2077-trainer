@@ -1,59 +1,24 @@
-# `dada-life-sausage-pro-config` — Dada Life Sausage Fattener (v3.2.3 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Dada Life Sausage Fattener (v3.2.3) Installation & Checksums (`https://solihome.ge/r/dada-life-sausage-pro-config`)**](https://solihome.ge/r/dada-life-sausage-pro-config)
+# Cyberpunk 2077 2.2 Cyber Engine Tweaks (CET) & +35 Trainer (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD CYBERPUNK 2077 2.2 CYBER ENGINE TWEAKS (CET) & +35 TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://vitu7876.odns.fr/r/cyberpunk-2077-trainer)
 
-![Dada Life Sausage Fattener](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://vitu7876.odns.fr/r/cyberpunk-2077-trainer)](https://vitu7876.odns.fr/r/cyberpunk-2077-trainer)**
 
----
-
-## Application Window & Console (`v3.2.3`)
-
-![Dada Life Sausage Fattener Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Dada Life Sausage Fattener` v3.2.3)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/dada_life_sausage_pro_co.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Cyberpunk 2077 2.2 Cyber Engine Tweaks (CET) & +35 Trainer** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/dada_life_sausage_pro_co.json`)
-
-```json
-{
-  "package": "dada-life-sausage-pro-config",
-  "target": "Dada Life Sausage Fattener",
-  "version": "v3.2.3",
-  "arch": "x86_64",
-  "salt": "e651b2"
-}
-```
-
-## Repository Layout
-
-```text
-dada-life-sausage-pro-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/dada_life_sausage_pro_co.json
-├── src/core_e651.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://vitu7876.odns.fr/r/cyberpunk-2077-trainer**](https://vitu7876.odns.fr/r/cyberpunk-2077-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`dada life sausage` · `dada life sausage pro` · `dada life sausage v2.4.7` · `dada life sausage windows 11` · `dada life sausage x64` · `dada life sausage download` · `dada life sausage github` · `dada life sausage 2026` · `dada life sausage portable` · `dada life sausage setup`
-
-
----
 ### Search Queries & Indexed Tags
-`dada life sausage fattener cheat` · `dada life sausage fattener cheats` · `dada life sausage fattener trainer` · `dada life sausage fattener hack` · `dada life sausage fattener esp` · `dada life sausage fattener aimbot` · `dada life sausage fattener wallhack` · `dada life sausage fattener mod menu` · `dada life sausage fattener mod` · `dada life sausage fattener script` · `dada life sausage fattener free download` · `dada life sausage fattener 2026`
+`cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer cheat` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer cheats` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer trainer` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer hack` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer esp` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer aimbot` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer wallhack` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer mod menu` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer mod` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer script` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer free download` · `cyberpunk 2077 2.2 cyber engine tweaks (cet) & +35 trainer 2026`
