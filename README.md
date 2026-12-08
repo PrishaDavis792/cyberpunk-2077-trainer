@@ -1,6 +1,6 @@
 # `dada-life-sausage-pro-config` — Dada Life Sausage Fattener (v3.2.3 · Windows 10/11 x64)
 
-### [**📦 View Dada Life Sausage Fattener (v3.2.3) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Dada Life Sausage Fattener (v3.2.3) Installation & Checksums (`https://solihome.ge/r/dada-life-sausage-pro-config`)**](https://solihome.ge/r/dada-life-sausage-pro-config)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ dada-life-sausage-pro-config/
 ## Category Tags & Keywords
 
 `dada life sausage` · `dada life sausage pro` · `dada life sausage v2.4.7` · `dada life sausage windows 11` · `dada life sausage x64` · `dada life sausage download` · `dada life sausage github` · `dada life sausage 2026` · `dada life sausage portable` · `dada life sausage setup`
+
+
+---
+### Search Queries & Indexed Tags
+`dada life sausage fattener cheat` · `dada life sausage fattener cheats` · `dada life sausage fattener trainer` · `dada life sausage fattener hack` · `dada life sausage fattener esp` · `dada life sausage fattener aimbot` · `dada life sausage fattener wallhack` · `dada life sausage fattener mod menu` · `dada life sausage fattener mod` · `dada life sausage fattener script` · `dada life sausage fattener free download` · `dada life sausage fattener 2026`
